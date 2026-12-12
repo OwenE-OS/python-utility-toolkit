@@ -1,48 +1,36 @@
 # Python Utility Toolkit
 
-A menu-driven collection of practical Python command-line utilities. Designed for Windows, Linux and macOS.
+A dark-themed desktop application containing practical Python utilities, built with Tkinter.
 
 ## Features
-- **Password generator:** creates passwords with Python's `secrets` module.
-- **File organiser:** previews proposed moves and requires confirmation before sorting files.
-- **System information:** displays OS, processor, Python and home-disk information.
-- **Text analyser:** counts words, characters, lines, sentences and common words.
-- **IP analyser:** validates IPv4/IPv6 addresses and displays address properties locally.
+- Password generator using Python's `secrets` module.
+- File organiser with folder picker, preview and confirmation before moving files.
+- System information and home-directory disk usage.
+- Text analyser for words, characters, lines, sentences and frequent words.
+- IPv4/IPv6 address analyser.
 
 ## Requirements
-- Python 3.10 or newer
-- No third-party packages required
+- Python 3.10+
+- Tkinter (included with most standard Windows Python installations)
+- No third-party Python packages required
 
 ## Run
 ```bash
 python main.py
 ```
-On some systems use `python3 main.py`.
 
-## File organiser safety
-The organiser previews changes and requires you to type `YES` before moving files. Test it on a temporary folder first. It does not process subfolders recursively and skips destination-name conflicts.
+## Safety
+The file organiser only processes files directly inside the selected folder, shows a preview, and asks for confirmation before moving anything. Test it on a temporary folder before using it on important files.
 
-## Run tests
-```bash
-python -m unittest discover -s tests -v
-```
+## Development transparency
+This project was developed with AI assistance using a vibe-coding workflow. AI tools helped generate and structure parts of the code and documentation. The project owner directs the work and is responsible for reviewing, testing, understanding and maintaining the code. AI-generated code can contain mistakes; review it before use.
 
 ## Roadmap
 - [x] Initial command-line toolkit
-- [x] File organiser confirmation
-- [x] IPv4 and IPv6 analysis
-- [ ] Add optional graphical interface
-- [ ] Export text-analysis reports
-- [ ] Add more system metrics
-
-## Development transparency
-
-This project was created with AI assistance using a vibe-coding workflow. AI tools helped generate and structure parts of the code and documentation. The project owner directs the work, reviews changes and is responsible for testing, understanding and maintaining the code.
-
-AI-generated code can contain mistakes. Please review it before using it, especially before running the file organiser on important folders. Contributions, bug reports and suggestions are welcome.
-
-## Contributing
-Issues, suggestions and pull requests are welcome. Include a clear description and tests where practical.
+- [x] Desktop graphical interface
+- [ ] Add automated tests for GUI workflows
+- [ ] Add exportable text analysis reports
+- [ ] Package as a standalone Windows application
 
 ## License
 MIT. See [LICENSE](LICENSE).
