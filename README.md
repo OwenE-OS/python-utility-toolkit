@@ -40,3 +40,7 @@ MIT. See [LICENSE](LICENSE).
 ### Project structure
 
 The application is split into small Python modules. `main.py` starts the program and delegates each menu option to a dedicated module. This keeps individual tools easier to understand, test and maintain.
+
+### Password generation
+
+The password generator uses Python's `secrets` module. This module is designed for security-sensitive random values and is a better choice for passwords than the general-purpose `random` module.
