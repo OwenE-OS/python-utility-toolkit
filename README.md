@@ -34,3 +34,9 @@ This project was developed with AI assistance using a vibe-coding workflow. AI t
 
 ## License
 MIT. See [LICENSE](LICENSE).
+
+## Development notes
+
+### Project structure
+
+The application is split into small Python modules. `main.py` starts the program and delegates each menu option to a dedicated module. This keeps individual tools easier to understand, test and maintain.
