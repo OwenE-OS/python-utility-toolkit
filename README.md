@@ -44,3 +44,7 @@ The application is split into small Python modules. `main.py` starts the program
 ### Password generation
 
 The password generator uses Python's `secrets` module. This module is designed for security-sensitive random values and is a better choice for passwords than the general-purpose `random` module.
+
+### Password length
+
+Longer randomly generated passwords are generally harder to guess than short ones. The toolkit accepts lengths from 8 to 128 characters so users can choose a length that suits the service they are using.
