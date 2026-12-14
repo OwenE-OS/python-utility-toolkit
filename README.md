@@ -48,3 +48,7 @@ The password generator uses Python's `secrets` module. This module is designed f
 ### Password length
 
 Longer randomly generated passwords are generally harder to guess than short ones. The toolkit accepts lengths from 8 to 128 characters so users can choose a length that suits the service they are using.
+
+### File organiser preview
+
+The file organiser should show the proposed file moves before changing anything. Previewing the plan helps users catch an incorrect folder selection before files are moved.
