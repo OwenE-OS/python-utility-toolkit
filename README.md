@@ -52,3 +52,7 @@ Longer randomly generated passwords are generally harder to guess than short one
 ### File organiser preview
 
 The file organiser should show the proposed file moves before changing anything. Previewing the plan helps users catch an incorrect folder selection before files are moved.
+
+### File organiser safety
+
+Test file organisation on a temporary folder containing copies of sample files. Avoid experimenting on important folders until you have checked the proposed categories and destinations.
