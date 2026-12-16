@@ -56,3 +56,7 @@ The file organiser should show the proposed file moves before changing anything.
 ### File organiser safety
 
 Test file organisation on a temporary folder containing copies of sample files. Avoid experimenting on important folders until you have checked the proposed categories and destinations.
+
+### File extensions
+
+The organiser categorises files using their extensions, such as `.png`, `.pdf` and `.mp3`. Extensions are useful hints, but they do not prove what a file contains.
