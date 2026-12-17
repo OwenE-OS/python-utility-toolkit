@@ -60,3 +60,7 @@ Test file organisation on a temporary folder containing copies of sample files. 
 ### File extensions
 
 The organiser categorises files using their extensions, such as `.png`, `.pdf` and `.mp3`. Extensions are useful hints, but they do not prove what a file contains.
+
+### Duplicate destinations
+
+A destination-name conflict should never silently overwrite an existing file. The toolkit skips destinations that already exist so the user can resolve conflicts manually.
