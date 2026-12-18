@@ -64,3 +64,7 @@ The organiser categorises files using their extensions, such as `.png`, `.pdf` a
 ### Duplicate destinations
 
 A destination-name conflict should never silently overwrite an existing file. The toolkit skips destinations that already exist so the user can resolve conflicts manually.
+
+### System information
+
+The system information tool uses Python's standard library to report operating system details, processor architecture, Python version and home-directory disk usage.
