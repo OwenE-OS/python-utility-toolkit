@@ -68,3 +68,7 @@ A destination-name conflict should never silently overwrite an existing file. Th
 ### System information
 
 The system information tool uses Python's standard library to report operating system details, processor architecture, Python version and home-directory disk usage.
+
+### Cross-platform paths
+
+Using `pathlib.Path` helps the toolkit work with Windows, Linux and macOS path conventions without manually joining path strings.
