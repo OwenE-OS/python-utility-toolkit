@@ -76,3 +76,7 @@ Using `pathlib.Path` helps the toolkit work with Windows, Linux and macOS path c
 ### Disk usage
 
 Disk usage values are reported in gibibytes by dividing byte counts by 1024 cubed. This is distinct from decimal gigabytes, which use powers of 1000.
+
+### Text analysis
+
+The text analyser counts words, characters, lines and approximate sentences. Sentence counting is heuristic because abbreviations and punctuation can make sentence boundaries ambiguous.
