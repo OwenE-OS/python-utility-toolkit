@@ -80,3 +80,7 @@ Disk usage values are reported in gibibytes by dividing byte counts by 1024 cube
 ### Text analysis
 
 The text analyser counts words, characters, lines and approximate sentences. Sentence counting is heuristic because abbreviations and punctuation can make sentence boundaries ambiguous.
+
+### Word frequency
+
+Word-frequency analysis normalises words to lowercase before counting them. This means `Python` and `python` are treated as the same word in the frequency summary.
