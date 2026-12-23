@@ -84,3 +84,7 @@ The text analyser counts words, characters, lines and approximate sentences. Sen
 ### Word frequency
 
 Word-frequency analysis normalises words to lowercase before counting them. This means `Python` and `python` are treated as the same word in the frequency summary.
+
+### IP address parsing
+
+Python's `ipaddress` standard-library module validates IPv4 and IPv6 addresses without sending the address to an external service.
