@@ -88,3 +88,7 @@ Word-frequency analysis normalises words to lowercase before counting them. This
 ### IP address parsing
 
 Python's `ipaddress` standard-library module validates IPv4 and IPv6 addresses without sending the address to an external service.
+
+### Private IP addresses
+
+Private IP ranges are intended for internal networks and are not directly globally routable. A private address such as `192.168.1.1` is common on home networks.
