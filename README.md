@@ -92,3 +92,7 @@ Python's `ipaddress` standard-library module validates IPv4 and IPv6 addresses w
 ### Private IP addresses
 
 Private IP ranges are intended for internal networks and are not directly globally routable. A private address such as `192.168.1.1` is common on home networks.
+
+### IPv4 and IPv6
+
+IPv4 addresses contain 32 bits, while IPv6 addresses contain 128 bits. Supporting both formats makes the IP analyser useful on modern mixed networks.
